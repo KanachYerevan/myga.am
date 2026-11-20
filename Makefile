@@ -1,6 +1,10 @@
 MD_FILES := $(shell find AGENTS.md docs content -name "*.md")
 # Use zola from PATH when available, otherwise the local copy in bin/.
 ZOLA := $(shell command -v zola 2>/dev/null || echo ./bin/zola)
+# Typst renders the print documents; see templates/pdf/.
+PDF := dist/species.pdf
+
+.PHONY: pdf
 
 serve:
 	$(ZOLA) serve
@@ -13,6 +17,12 @@ build:
 	mkdir -p dist
 	$(ZOLA) build
 	find dist -type f -print0 | xargs -0 ls -ldh
+
+# Print edition of the species tables. Kept out of `build`, which wipes dist.
+pdf:
+	@mkdir -p dist
+	typst compile --root . templates/pdf/species.typ $(PDF)
+	@ls -lh $(PDF)
 
 format:
 	@npx -y prettier --write --list-different $(MD_FILES)
