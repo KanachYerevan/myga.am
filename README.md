@@ -25,3 +25,8 @@ The built site is deployed to Cloudflare Pages.
 ## Icon sources
 
 - https://www.svgrepo.com/vectors/
+- https://phosphoricons.com/
+- https://thenounproject.com/
+- https://animate-ui.com/docs/icons
+- https://hugeicons.com/
+- https://fonts.google.com/icons
