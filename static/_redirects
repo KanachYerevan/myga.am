@@ -219,3 +219,12 @@
 /ru/guidelines/biodiversity  /ru/guidelines/infrastructure/  301
 /hy/guidelines/biodiversity/  /hy/guidelines/infrastructure/  301
 /hy/guidelines/biodiversity  /hy/guidelines/infrastructure/  301
+
+# Planting standard: the 2022 edition and its transcripts moved to EAS code
+# filenames (EAS-03-2022.*), and the current edition is EAS-03-2026.*. Old
+# links land on the page that explains the standard and offers the current
+# download. Paths are percent-encoded because Pages matches the encoded
+# request path, and a literal space would be read as the field separator.
+/documents/European%20Tree%20Planting%20Standard%202022.pdf  /guidelines/references/eac-planting/  301
+/documents/European%20Tree%20Planting%20Standard%202022.md  /guidelines/references/eac-planting/  301
+/documents/European%20Tree%20Planting%20Standard%202022-RU.md  /guidelines/references/eac-planting/  301
