@@ -6,7 +6,7 @@ weight: 3
 date: "2026-11-29"
 ---
 
-The Cabling and Bracing Standard provides engineering guidelines for installing dynamic support systems that secure co-dominant stems or heavy branches without wounding the tree. Unlike rigid bolting or immediate removal, these non-invasive synthetic systems allow the tree to move naturally while preventing catastrophic failure during high winds. This approach offers a safe, verified alternative for preserving Yerevan's mature heritage trees that might otherwise be condemned as hazardous by risk-averse officials.
+The standard covers the methods of stabilising a tree with dynamic and static support systems: which system suits which defect, how it is installed and how it is inspected afterwards. It gives the criteria for replacing or removing a system, and guidance on managing the site around the work.
 
 <img class="illustration" src="/documents/EAS-02-2022.jpg" alt="Cover of the European Tree Cabling and Bracing Standard" style="height: 300px; width: auto">
 

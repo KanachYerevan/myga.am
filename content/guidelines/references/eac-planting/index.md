@@ -6,7 +6,7 @@ weight: 4
 date: "2026-11-29"
 ---
 
-This standard outlines the critical procedures for site preparation, plant quality assessment, and post-planting care to ensure high survival rates in urban environments. It mandates specific technical requirements, such as the visibility of the root flare and the use of mulch rings, which are often overlooked in local mass-planting campaigns. By enforcing these protocols, the city can prevent the common cycle where saplings die from root suffocation or mechanical damage within their first year of establishment.
+The standard covers the planting of trees outside forest environments: how a site is assessed and prepared, what quality of stock is required and the sequence of the planting itself. It then sets the care due in the following years — watering, mulching, staking and inspection — with separate sections on palms and on transplanting large trees.
 
 <img class="illustration" src="/documents/EAS-03-2026.jpg" alt="Cover of the European Tree Planting Standard" style="height: 300px; width: auto">
 
