@@ -25,6 +25,11 @@
   }
 }
 
+.post img.illustration {
+  display: block;
+  margin: 2rem 0;
+}
+
 @media screen and (max-width: 600px) {
   .post div.buttons ul {
     flex-direction: column;

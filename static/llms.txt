@@ -39,3 +39,11 @@
 - **[Map of Trees](https://kanachyerevan.am/status/map/):** Interactive inventory and mapping application.
 - **[Legal Library](https://kanachyerevan.am/guidelines/legal/):** Database of urban greening laws and standards.
 - **[Green Directory](https://kanachyerevan.am/about/directory/):** Vetted directory of nurseries and professionals.
+
+## Reference Standards (full text)
+
+Plain-text editions of the three European Arboricultural Standards cited throughout the Guidelines. Each keeps the standard's own paragraph numbering, so a clause can be quoted exactly as `3.4.4` rather than paraphrased.
+
+- **[EAS 01:2024 — European Tree Pruning Standard](https://kanachyerevan.am/documents/EAS-01-2024.md):** Sections 1–7: pruning techniques, tree classification, the pruning matrix by species, palm trees, planning and site management.
+- **[EAS 02:2022 — European Tree Cabling/Bracing Standard](https://kanachyerevan.am/documents/EAS-02-2022.md):** Sections 1–6: methods of stabilisation, dynamic and static systems, inspection, replacement and site management. Russian translation: **[EAS-02-2022-RU.md](https://kanachyerevan.am/documents/EAS-02-2022-RU.md)**.
+- **[EAS 03:2026 — European Tree Planting Standard](https://kanachyerevan.am/documents/EAS-03-2026.md):** Sections 1–9: planting location, tree stock quality, the standard planting procedure, post-planting care, palms and transplanting.
