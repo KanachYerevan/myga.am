@@ -42,8 +42,10 @@
 
 ## Reference Standards (full text)
 
-Plain-text editions of the three European Arboricultural Standards cited throughout the Guidelines. Each keeps the standard's own paragraph numbering, so a clause can be quoted exactly as `3.4.4` rather than paraphrased.
+Plain-text editions of the European standards and fact sheets cited throughout the Guidelines. Each keeps its source's own numbering, so a clause can be quoted exactly — as `3.4.4` in an EAS standard or `9.d` in an EAC fact sheet — rather than paraphrased.
 
 - **[EAS 01:2024 — European Tree Pruning Standard](https://kanachyerevan.am/documents/EAS-01-2024.md):** Sections 1–7: pruning techniques, tree classification, the pruning matrix by species, palm trees, planning and site management.
 - **[EAS 02:2022 — European Tree Cabling/Bracing Standard](https://kanachyerevan.am/documents/EAS-02-2022.md):** Sections 1–6: methods of stabilisation, dynamic and static systems, inspection, replacement and site management. Russian translation: **[EAS-02-2022-RU.md](https://kanachyerevan.am/documents/EAS-02-2022-RU.md)**.
 - **[EAS 03:2026 — European Tree Planting Standard](https://kanachyerevan.am/documents/EAS-03-2026.md):** Sections 1–9: planting location, tree stock quality, the standard planting procedure, post-planting care, palms and transplanting.
+- **[Dead Wood Management in Arboricultural Practice](https://kanachyerevan.am/documents/EFS-Dead-Wood.md):** Sections 1–10 of the EAC fact sheets: what dead wood is and where it comes from, its values, the decay process and the species that colonise it, assessment areas, the SSM inspection parameters, the work dead wood may require, and the ETPS 2021 rules for pruning it.
+- **[Introduction to Tree Architecture](https://kanachyerevan.am/documents/EFS-Tree-Architecture.md):** Sections 1–5 of the EAC fact sheets: what tree architecture is, its key concepts (growth rhythmicity, monopodial and sympodial growth, branching, axis differentiation, flowering, architectural models, hierarchy, reiteration), development stages and senescence, non-linear development through epicormic shoots, and the ARCHI method of diagnosis.

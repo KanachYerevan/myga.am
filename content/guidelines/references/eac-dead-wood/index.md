@@ -1,5 +1,5 @@
 ---
-title: "Dead Wood Management (EAC)"
+title: "EAS — Dead Wood Management"
 description: "EAC fact sheet on the value of dead wood and how to retain it without raising risk"
 summary: "What the EAC fact sheet on dead wood management sets out: why standing snags, high stumps and dead limbs are worth keeping, how to inspect them for stability, and when removal is actually justified."
 weight: 5
