@@ -35,5 +35,3 @@
 - static/documents/EAS-03-2026.md: "Full text of sections 1–9 of the European Tree Planting Standard (EAS 03:2026, 2nd edition), transcribed with the standard’s own paragraph numbering."
 - static/documents/European Tree Cabling Standard 2022.md: "Full text of sections 1–6 of the European Tree Cabling/Bracing Standard (TeST/EAC, 2022), transcribed with the standard's own paragraph numbering."
 - static/documents/European Tree Cabling Standard 2022-RU.md: "Перевод разделов 1–6 Европейского стандарта каблинга и скрепления деревьев (TeST/EAC, 2022) с сохранением нумерации пунктов оригинала."
-- static/documents/European Tree Pruning Standard 2021.md: "Full text of sections 1–7 of the European Tree Pruning Standard (EAS 01:2021), transcribed with the standard's own paragraph numbering."
-- static/documents/European Tree Pruning Standard 2021-RU.md: "Полный текст разделов 1–7 Европейского стандарта обрезки деревьев (EAS 01:2021) с сохранением нумерации пунктов оригинала."
