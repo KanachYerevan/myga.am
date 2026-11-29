@@ -30,8 +30,6 @@
 - docs/reports/seo-2026-09-actions.md: "Problem inventory and prioritised action items derived from the September 2026 Search Console and GA4 report, with proposed titles, file targets and a 90-day measurement plan."
 - docs/reports/seo-2026-09.md: "Search Console and GA4 analysis for kanachyerevan.am with prioritised, file-level recommendations to improve search visibility."
 - docs/seo.md: "How to run the Search Console and GA4 analysis pipeline, where credentials live, and how to read the generated report."
-- static/documents/EAS-03-2022.md: "Full text of sections 1–8 of the European Tree Planting Standard (TeST/EAC, 2022), transcribed with the standard's own paragraph numbering."
-- static/documents/EAS-03-2022-RU.md: "Перевод разделов 1–8 Европейского стандарта посадки деревьев (TeST/EAC, 2022) с сохранением нумерации пунктов оригинала."
 - static/documents/EAS-03-2026.md: "Full text of sections 1–9 of the European Tree Planting Standard (EAS 03:2026, 2nd edition), transcribed with the standard’s own paragraph numbering."
 - static/documents/European Tree Cabling Standard 2022.md: "Full text of sections 1–6 of the European Tree Cabling/Bracing Standard (TeST/EAC, 2022), transcribed with the standard's own paragraph numbering."
 - static/documents/European Tree Cabling Standard 2022-RU.md: "Перевод разделов 1–6 Европейского стандарта каблинга и скрепления деревьев (TeST/EAC, 2022) с сохранением нумерации пунктов оригинала."

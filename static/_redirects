@@ -237,3 +237,9 @@
 /documents/European%20Tree%20Pruning%20Standard%202021-RU.pdf  /guidelines/references/eac-pruning/  301
 /documents/European%20Tree%20Pruning%20Standard%202021.md  /guidelines/references/eac-pruning/  301
 /documents/European%20Tree%20Pruning%20Standard%202021-RU.md  /guidelines/references/eac-pruning/  301
+
+# Cabling standard: the PDF moved to an EAS code filename (EAS-02-2022.pdf).
+# Old links land on the page that explains the standard and offers the
+# current download. Paths are percent-encoded because Pages matches the
+# encoded request path.
+/documents/European%20Tree%20Cabling%20Standard%202022.pdf  /guidelines/references/eac-cabling/  301
