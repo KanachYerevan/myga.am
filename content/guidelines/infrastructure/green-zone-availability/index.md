@@ -6,7 +6,7 @@ weight = 9
 description = "The 3-30-300 benchmark for canopy cover and park access, and how far Yerevan is from it."
 +++
 
-The United Nations [defines a framework](https://land.unece.org/treesincities/policy-brief) for improving urban health and biodiversity. It measures how evenly tree canopy covers the city and how accessible green zones are. This has nothing to do with the "square meters per person" metric, which was never an official standard, but is still often [quoted by Yerevan](/journal/green-space-requirement/) and other cities.
+The United Nations [defines a framework](https://land.unece.org/treesincities/policy-brief) for improving urban health and biodiversity. It measures how evenly tree canopy covers the city and how accessible green zones are. This has nothing to do with the "square meters per person" metric, which was never an official standard, but is still often [quoted by Yerevan](/notes/green-space-requirement/) and other cities.
 
 The framework, called the "3-30-300 Rule", states that in a healthy environment, you should see 3 mature trees from your window, tree canopy should cover 30% of the area, and it should take less than a 300-meter walk to reach a safe, publicly accessible park of at least 0.5 hectares.
 
