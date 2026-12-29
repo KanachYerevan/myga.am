@@ -1,28 +1,26 @@
 +++
-title = "Urban Greening: WHO Standards and the Reality of Yerevan"
+title = "Measuring Urban Greenery: How to Count What Actually Works"
 date = "2025-12-22"
 weight = 8
 
 [extra]
 status = "asset"
 title = "Green Space Density"
-verdict_short = "Consider age"
-description = "An analysis of WHO recommendations for green space density and a review of the situation in Yerevan."
+verdict_short = "Measure access, not averages"
+description = "Why per-capita square-meter targets mislead, what the WHO actually measures, and how to account for saplings, walls, and roofs."
 +++
 
-Discussions about urban green space often get bogged down in dry statistics that fail to capture the actual quality of the environment. While the World Health Organization (WHO) has established specific metrics to safeguard physical and mental health, applying these standards to Yerevan requires a more nuanced analysis than simply checking boxes.
+Discussions about urban green space often get bogged down in dry statistics that fail to capture the actual quality of the environment. Evaluating Yerevan's greenery requires looking past citywide square-meter averages to what residents can actually reach and what trees actually deliver.
 
-{{ green_density() }}
+## What the WHO Actually Measures (and What It Doesn't)
 
-## WHO Standards: From Minimum to Ideal
+A widely repeated claim holds that the World Health Organization (WHO) sets a minimum of 9 m² of green space per person, with 20–25 m² as a comfortable target and 50 m² as the ideal. In reality, **these figures are not WHO standards**—the 9 m² figure originated in a 1968 Italian housing decree, as explained in our [note on green space requirements](/notes/green-space-requirement/).
 
-The WHO recommends tracking two key indicators for green space provision. The absolute minimum is set at 9 m² of public green space per resident. This isn't an arbitrary figure; research indicates it is the threshold required to prevent the urban environment from exerting constant psychological pressure on its inhabitants.
-
-The ideal target, however, is 50 m² per person. At this density, a city's ecosystem becomes self-sustaining and fully capable of regulating the microclimate. Between these two extremes lies a "comfortable standard"—typically around 20–25 m² per person—which is often used as a benchmark in dense European cities. This level ensures a friendly urban environment, even if the ideal remains out of reach due to building density.
+The WHO's actual guidance focuses on **proximity and accessibility**, not area per resident. Its recommended indicator is the share of residents living within 300 meters of a publicly accessible park of at least 0.5 hectares. Dividing total green area by population hides whether people can walk to shade or whether the greenery sits behind a fence.
 
 ## Why Statistics Ignore Private and Remote Areas
 
-It is crucial to note that WHO standards strictly count public use areas—accessible parks, squares, and public gardens. Private courtyards, embassy grounds, or gated communities are excluded from these statistics, and for good reason.
+It is crucial to note that meaningful green-space accounting strictly counts public use areas—accessible parks, squares, and public gardens. Private courtyards, embassy grounds, or gated communities are excluded from these statistics, and for good reason.
 
 The WHO views green space not merely as a source of oxygen, but as a public health tool essential for mental well-being. A gated garden may produce oxygen and cool the air slightly, but it offers no recreational value to the average citizen. You cannot enter it to relieve stress, take a walk, or seek shelter from the heat. In terms of social function and combating urban stress, an inaccessible green zone effectively does not exist for the general public.
 
@@ -30,7 +28,7 @@ The same logic applies to geographical accessibility. Cities often pad their sta
 
 ## The Situation in Yerevan: Numbers vs. Reality
 
-According to recent data, if we count new saplings, Yerevan's green space provision has risen to 8.5 m² per person, bringing the city tantalizingly close to the WHO minimum. However, urban planners and ecologists argue that blindly counting fresh plantings alongside mature parks creates a misleading picture.
+According to official reports, Yerevan claims about 8.4–8.5 m² of green space per person when new plantings are included. However, urban planners and ecologists argue that blindly counting fresh plantings alongside mature parks creates a misleading picture.
 
 Official reports highlight large-scale projects, such as the creation of 60 hectares of new forest planted with high-quality, large-sized trees (about 4 meters tall). While this is a massive improvement over planting mere twigs, even a four-meter tree undergoes significant stress when transplanted. For the first two or three years, it directs all its energy toward root system recovery, resulting in almost no canopy growth.
 
@@ -40,7 +38,7 @@ These new plantings will not begin to perform full ecosystem functions for quite
 
 Modern cities are complex, three-dimensional structures, raising questions about how to count non-standard greenery like living roofs and vertical gardens. In classic statistics, green roofs are only counted if they are publicly accessible—essentially functioning as elevated parks. Technical green roofs, while ecologically beneficial to the building itself, are excluded from recreational area calculations.
 
-Vertical greening is even trickier. In standard land-use statistics, a green wall usually contributes 0 m² because calculations are based on ground projection. However, advanced environmental indices, such as the [Green Factor](https://www.london.gov.uk/publications/urban-greening-factor), account for green walls using a reduction factor (typically 0.5–0.7 of their vertical surface area). This means that while a green wall won't help the city officially meet WHO surface area targets, it makes a tangible contribution to reducing street temperatures—a benefit clearly visible on thermal maps and satellite imagery.
+Vertical greening is even trickier. In standard land-use statistics, a green wall usually contributes 0 m² because calculations are based on ground projection. However, advanced environmental indices, such as the [Green Factor](https://www.london.gov.uk/publications/urban-greening-factor), account for green walls using a reduction factor (typically 0.5–0.7 of their vertical surface area). This means that while a green wall won't show up in standard ground-projection area tables, it makes a tangible contribution to reducing street temperatures—a benefit clearly visible on thermal maps and satellite imagery.
 
 ![Green wall](green-wall.jpg)
 
