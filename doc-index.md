@@ -54,6 +54,7 @@
 - content/guidelines/references/species/index.hy.md: "Երևանում գրանցված ծառերի, թփերի և մագլցող բույսերի ընդհանուր տեղեկատու՝ աղյուսակների բացատրություններով։"
 - content/guidelines/references/species/index.md: "Shared reference on the trees, shrubs and climbers recorded in Yerevan, with the notes for reading the tables."
 - content/guidelines/references/species/index.ru.md: "Общий справочник по деревьям, кустарникам и лианам, отмеченным в Ереване, с пояснениями к таблицам."
+- docs/Deploying.md: "Deployment pipeline overview, diagnosing Invalid access token errors (code 9109), and rotating CLOUDFLARE_PAGES_TOKEN."
 - docs/reports/seo-2026-09-actions.md: "Problem inventory and prioritised action items derived from the September 2026 Search Console and GA4 report, with proposed titles, file targets and a 90-day measurement plan."
 - docs/reports/seo-2026-09.md: "Search Console and GA4 analysis for kanachyerevan.am with prioritised, file-level recommendations to improve search visibility."
 - docs/seo.md: "How to run the Search Console and GA4 analysis pipeline, where credentials live, and how to read the generated report."

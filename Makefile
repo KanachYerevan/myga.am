@@ -37,4 +37,4 @@ seo:
 	.venv/bin/python bin/seo/analyze.py
 
 deploy-cloudflare:
-	npx wrangler pages deploy ./dist --project-name=myga --branch=master
+	npx wrangler pages deploy ./dist --project-name=myga --branch=master --commit-dirty=true
