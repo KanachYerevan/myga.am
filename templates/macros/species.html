@@ -1,14 +1,16 @@
 {#
     Species table.
 
-    Renders the rows of data/species.yaml as a table. `groups` is a list of
-    group values to include (tree, conifer, shrub, vine); pass an empty list
-    or omit it in the caller to render every entry.
+    Renders the rows of data/species/{trees,shrubs,climbers}.csv as a table.
+    `headers` and `records` come from Zola's `load_data()` on the CSV files.
+    `groups` is a list of group values to include (tree, conifer, shrub, vine);
+    pass an empty list or omit it in the caller to render every entry.
+    Rows are expected to be pre-sorted by `latin` in the CSV files.
 
-    Required data keys: latin. Optional: english, russian, armenian, height,
-    width, evergreen, opals, zone, water, light, shelter. `opals_basis` (genus
-    or species) records where the score came from and is deliberately not
-    rendered.
+    Required columns: latin. Optional: english, russian, armenian, group,
+    height, width, evergreen, opals, zone, water, light, shelter. `opals_basis`
+    (genus or species) records where the score came from and is deliberately
+    not rendered.
 
     `lang` selects the language of the column headings, the <abbr> tooltips and
     the common-name column: the table shows the Russian name on the Russian
@@ -17,8 +19,8 @@
 
     H and W are the average height and width of a mature specimen, in metres.
     Evergreen is set on species that hold their foliage through winter; an
-    entry without the key is deciduous. It renders as a tick, and there is no
-    unknown state, so an empty cell always means deciduous.
+    empty cell means deciduous. It renders as a tick, and there is no unknown
+    state, so an empty cell always means deciduous.
     Z is the coldest USDA hardiness zone in which the species is normally
     hardy outdoors. Entries needing a warmer zone than Yerevan (7b) are
     marked with an asterisk. Water is the WUCOLS IV water-use class: vl, l,
@@ -31,11 +33,40 @@
     The table is wrapped in .species-table, which owns the horizontal scroll
     on narrow screens so the table itself can fill the whole content column.
 #}
-{% macro table(entries, groups, lang) %}
+{% macro table(headers, records, groups, lang) %}
     {% set site_zone = 7 %}
+    {% set_global i_latin = 0 %}
+    {% set_global i_english = -1 %}
+    {% set_global i_russian = -1 %}
+    {% set_global i_armenian = -1 %}
+    {% set_global i_group = -1 %}
+    {% set_global i_height = -1 %}
+    {% set_global i_width = -1 %}
+    {% set_global i_evergreen = -1 %}
+    {% set_global i_zone = -1 %}
+    {% set_global i_water = -1 %}
+    {% set_global i_light = -1 %}
+    {% set_global i_shelter = -1 %}
+    {% set_global i_opals = -1 %}
+    {% for h in headers %}
+        {% if h == "latin" %}{% set_global i_latin = loop.index0 %}
+        {% elif h == "english" %}{% set_global i_english = loop.index0 %}
+        {% elif h == "russian" %}{% set_global i_russian = loop.index0 %}
+        {% elif h == "armenian" %}{% set_global i_armenian = loop.index0 %}
+        {% elif h == "group" %}{% set_global i_group = loop.index0 %}
+        {% elif h == "height" %}{% set_global i_height = loop.index0 %}
+        {% elif h == "width" %}{% set_global i_width = loop.index0 %}
+        {% elif h == "evergreen" %}{% set_global i_evergreen = loop.index0 %}
+        {% elif h == "zone" %}{% set_global i_zone = loop.index0 %}
+        {% elif h == "water" %}{% set_global i_water = loop.index0 %}
+        {% elif h == "light" %}{% set_global i_light = loop.index0 %}
+        {% elif h == "shelter" %}{% set_global i_shelter = loop.index0 %}
+        {% elif h == "opals" %}{% set_global i_opals = loop.index0 %}
+        {% endif %}
+    {% endfor %}
     {% set_global count = 0 %}
-    {% for entry in entries %}
-        {% if groups | length == 0 or entry.group in groups %}
+    {% for row in records %}
+        {% if groups | length == 0 or row[i_group] in groups %}
             {% set_global count = count + 1 %}
         {% endif %}
     {% endfor %}
@@ -56,18 +87,20 @@
                 </tr>
             </thead>
             <tbody>
-                {% for species in entries | sort(attribute="latin") %}
-                    {% if groups | length == 0 or species.group in groups %}
+                {% for row in records %}
+                    {% if groups | length == 0 or row[i_group] in groups %}
+                        {% set zone_val = row[i_zone] %}
+                        {% set marginal = zone_val != "" and zone_val | float > site_zone %}
                         <tr>
-                            <td><i>{{ species.latin }}</i></td>
-                            <td>{% if lang == "ru" %}{% if species.russian is defined %}{{ species.russian }}{% endif %}{% elif lang == "hy" %}{% if species.armenian is defined %}{{ species.armenian }}{% endif %}{% elif species.english is defined %}{{ species.english }}{% endif %}</td>
-                            <td class="numeric">{% if species.height is defined %}{{ species.height }}{% else %}-{% endif %}</td>
-                            <td class="numeric">{% if species.width is defined %}{{ species.width }}{% else %}-{% endif %}</td>
-                            <td class="tick">{% if species.evergreen is defined %}<abbr title="{{ trans(key="species_e_title", lang=lang) }}">✓</abbr>{% endif %}</td>
-                            <td class="numeric{% if species.zone is defined and species.zone > site_zone %} marginal{% endif %}">{% if species.zone is defined %}{{ species.zone }}{% else %}-{% endif %}{% if species.zone is defined and species.zone > site_zone %}*{% endif %}</td>
-                            <td>{% if species.water is defined %}{{ species.water | upper }}{% else %}-{% endif %}</td>
-                            <td>{% if species.light is defined %}{{ species.light | upper }}{% else %}-{% endif %}{% if species.shelter is defined %}<abbr title="{{ trans(key="species_shelter_title", lang=lang) }}">†</abbr>{% endif %}</td>
-                            <td class="numeric">{% if species.opals is defined %}{{ species.opals }}{% else %}-{% endif %}</td>
+                            <td><i>{{ row[i_latin] }}</i></td>
+                            <td>{% if lang == "ru" %}{% if i_russian >= 0 %}{{ row[i_russian] }}{% endif %}{% elif lang == "hy" %}{% if i_armenian >= 0 %}{{ row[i_armenian] }}{% endif %}{% elif i_english >= 0 %}{{ row[i_english] }}{% endif %}</td>
+                            <td class="numeric">{% if i_height >= 0 and row[i_height] != "" %}{{ row[i_height] }}{% else %}-{% endif %}</td>
+                            <td class="numeric">{% if i_width >= 0 and row[i_width] != "" %}{{ row[i_width] }}{% else %}-{% endif %}</td>
+                            <td class="tick">{% if i_evergreen >= 0 and row[i_evergreen] != "" %}<abbr title="{{ trans(key="species_e_title", lang=lang) }}">✓</abbr>{% endif %}</td>
+                            <td class="numeric{% if marginal %} marginal{% endif %}">{% if zone_val != "" %}{{ zone_val }}{% else %}-{% endif %}{% if marginal %}*{% endif %}</td>
+                            <td>{% if i_water >= 0 and row[i_water] != "" %}{{ row[i_water] | upper }}{% else %}-{% endif %}</td>
+                            <td>{% if i_light >= 0 and row[i_light] != "" %}{{ row[i_light] | upper }}{% else %}-{% endif %}{% if i_shelter >= 0 and row[i_shelter] != "" %}<abbr title="{{ trans(key="species_shelter_title", lang=lang) }}">†</abbr>{% endif %}</td>
+                            <td class="numeric">{% if i_opals >= 0 and row[i_opals] != "" %}{{ row[i_opals] }}{% else %}-{% endif %}</td>
                         </tr>
                     {% endif %}
                 {% endfor %}

@@ -1,19 +1,40 @@
 {#
     Shortcode bridge: Markdown cannot import macros directly, so the page
-    calls {{ species_table() }} and this loads the data and hands it over.
+    calls {{ species_table() }} and this loads the CSV data and hands it over.
 
     Optional argument:
         groups="tree,conifer"   limit to those groups
-    Without it every entry is rendered.
+    Without it every CSV file is loaded and rendered.
 #}
 {% import "macros/species.html" as species %}
 
-{% set entries = load_data(path="data/species.yaml") %}
+{% set trees_csv = load_data(path="data/species/trees.csv") %}
+{% set headers = trees_csv.headers %}
 
 {% if groups is defined %}
     {% set selected = groups | split(pat=",") %}
+    {% if "tree" in selected or "conifer" in selected %}
+        {% set records = trees_csv.records %}
+    {% elif "shrub" in selected %}
+        {% set shrubs_csv = load_data(path="data/species/shrubs.csv") %}
+        {% set records = shrubs_csv.records %}
+    {% elif "vine" in selected %}
+        {% set climbers_csv = load_data(path="data/species/climbers.csv") %}
+        {% set records = climbers_csv.records %}
+    {% else %}
+        {% set shrubs_csv = load_data(path="data/species/shrubs.csv") %}
+        {% set climbers_csv = load_data(path="data/species/climbers.csv") %}
+        {% set records = trees_csv.records
+            | concat(with=shrubs_csv.records)
+            | concat(with=climbers_csv.records) %}
+    {% endif %}
 {% else %}
     {% set selected = [] %}
+    {% set shrubs_csv = load_data(path="data/species/shrubs.csv") %}
+    {% set climbers_csv = load_data(path="data/species/climbers.csv") %}
+    {% set records = trees_csv.records
+        | concat(with=shrubs_csv.records)
+        | concat(with=climbers_csv.records) %}
 {% endif %}
 
-{{ species::table(entries=entries, groups=selected, lang=lang) }}
+{{ species::table(headers=headers, records=records, groups=selected, lang=lang) }}

@@ -4,9 +4,10 @@
 //
 //     typst compile --root . templates/pdf/species.typ dist/species.pdf
 //
-// The document is generated from data/species.yaml, the same file the website
-// reads through templates/shortcodes/species_table.html. Nothing is duplicated
-// here: add a species to the YAML and it appears in the PDF on the next build.
+// The document is generated from data/species/{trees,shrubs,climbers}.csv, the
+// same files the website reads through templates/shortcodes/species_table.html.
+// Nothing is duplicated here: add a species to the CSV and it appears in the
+// PDF on the next build.
 //
 // The sections mirror the website: the trees table carries both the tree and
 // conifer groups, then shrubs, then climbers (the `vine` group). Rows are
@@ -14,16 +15,35 @@
 //
 // Type is DejaVu Sans Condensed. Armenian is the constraint: it is the only
 // family installed here that covers Armenian, Cyrillic and the Latin
-// typographic marks used in the cells, and the condensed face keeps 330 rows
+// typographic marks used in the cells, and the condensed face keeps the rows
 // in a printable number of pages. The stretch is selected rather than the
 // family name, because Typst exposes "DejaVu Sans Condensed" as the same
 // family at 87.5% width.
 //
 // Everything the reader needs to interpret the columns sits in the legend on
-// the first page, taken from the notes at the top of data/species.yaml and the
+// the first page, taken from data/species/README.md and the
 // "Understanding the data" list on /guidelines/references/species/.
 
-#let species = yaml("/data/species.yaml")
+#let load-csv(path) = {
+  let rows = csv(path)
+  let headers = rows.first()
+  rows.slice(1).map(r => {
+    let entry = (:)
+    for (i, h) in headers.enumerate() {
+      let val = r.at(i)
+      if val != "" {
+        entry.insert(h, if h == "zone" { float(val) } else { val })
+      }
+    }
+    entry
+  })
+}
+
+#let species = (
+  ..load-csv("/data/species/trees.csv"),
+  ..load-csv("/data/species/shrubs.csv"),
+  ..load-csv("/data/species/climbers.csv"),
+)
 
 // Yerevan is USDA zone 7b; a rating above this is marked marginal on the site.
 #let site-zone = 7
