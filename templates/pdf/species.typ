@@ -73,8 +73,8 @@
 #let row(entry) = (
   [#emph(entry.at("latin"))],
   cell(field(entry, "english")),
-  entry.at("russian"),
-  entry.at("armenian"),
+  cell(field(entry, "russian")),
+  cell(field(entry, "armenian")),
   cell(field(entry, "height")),
   cell(field(entry, "width")),
   if "evergreen" in entry { "✓" } else { "" },

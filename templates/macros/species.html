@@ -5,7 +5,7 @@
     group values to include (tree, conifer, shrub, vine); pass an empty list
     or omit it in the caller to render every entry.
 
-    Required data keys: latin, russian, armenian. Optional: english, height,
+    Required data keys: latin. Optional: english, russian, armenian, height,
     width, evergreen, opals, zone, water, light, shelter. `opals_basis` (genus
     or species) records where the score came from and is deliberately not
     rendered.
@@ -33,6 +33,13 @@
 #}
 {% macro table(entries, groups, lang) %}
     {% set site_zone = 7 %}
+    {% set_global count = 0 %}
+    {% for entry in entries %}
+        {% if groups | length == 0 or entry.group in groups %}
+            {% set_global count = count + 1 %}
+        {% endif %}
+    {% endfor %}
+    <p class="table-summary">{{ trans(key="species_count", lang=lang) | replace(from="$count", to=count | as_str) }}</p>
     <div class="species-table">
         <table class="species">
             <thead>
@@ -53,7 +60,7 @@
                     {% if groups | length == 0 or species.group in groups %}
                         <tr>
                             <td><i>{{ species.latin }}</i></td>
-                            <td>{% if lang == "ru" %}{{ species.russian }}{% elif lang == "hy" %}{{ species.armenian }}{% elif species.english is defined %}{{ species.english }}{% endif %}</td>
+                            <td>{% if lang == "ru" %}{% if species.russian is defined %}{{ species.russian }}{% endif %}{% elif lang == "hy" %}{% if species.armenian is defined %}{{ species.armenian }}{% endif %}{% elif species.english is defined %}{{ species.english }}{% endif %}</td>
                             <td class="numeric">{% if species.height is defined %}{{ species.height }}{% else %}-{% endif %}</td>
                             <td class="numeric">{% if species.width is defined %}{{ species.width }}{% else %}-{% endif %}</td>
                             <td class="tick">{% if species.evergreen is defined %}<abbr title="{{ trans(key="species_e_title", lang=lang) }}">✓</abbr>{% endif %}</td>

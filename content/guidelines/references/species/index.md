@@ -16,6 +16,10 @@ Here we share it with everyone.
 
 Use it freely for your own projects, and [send us updates](https://t.me/make_yerevan_green_again) when you find something wrong or missing.
 
+The main criterion for including a species here is cold hardiness to USDA zone 6; other needs, such as water, light, and soil, can be managed on site.
+
+> Quick jump: [trees](#trees) - [shrubs](#shrubs) - [climbers](#climbers)
+
 ## Trees
 
 A tree here means anything that lifts a crown on a trunk, conifers included.
