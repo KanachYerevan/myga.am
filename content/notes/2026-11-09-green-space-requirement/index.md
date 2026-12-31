@@ -1,6 +1,5 @@
 +++
 title = "How Much Green Space Does a City Actually Need?"
-date = "2026-11-09"
 description = "Why the 'WHO 9 square meters per person' standard does not exist, where the number actually came from, and how accessible Yerevan's parks really are by district."
 +++
 
